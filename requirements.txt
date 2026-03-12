@@ -1,0 +1,6 @@
+trl
+transformers
+datasets
+accelerate
+peft
+torch
